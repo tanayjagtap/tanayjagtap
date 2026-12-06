@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Tanay Jagtap
 
-<!--
-**tanayjagtap/tanayjagtap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Computer Engineering Student | Curious Mind*
 
-Here are some ideas to get you started:
+### Who am I?
+I'm a Computer Engineering undergraduate interested in building practical projects and exploring new technologies. Currently exploring AI/ML, Cybersecurity, and IoT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What am I working on?
+- Exploring Machine Learning and Artificial Intelligence.
+- Building projects using Java and Python.
+- Learning more about Cybersecurity and IoT.
+- Improving my problem-solving and development skills.
+
+### Tools & Technologies
+- **Languages:** Java, Python, C++, SQL
+- **Tools:** VS Code, Git, GitHub
+- **Interests:** AI/ML, Cybersecurity, IoT
+
+### How to reach me?
+
+- **LinkedIn:** www.linkedin.com/in/tanay-jagtap
+- **Email:** jagtaptanay7@gmail.com
+
+---
+
+*Building quietly. Learning constantly. Creating meaningfully.*
